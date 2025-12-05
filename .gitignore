@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / setuptools stuff
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# Environments
+venv/
+.env
+
+# Data and Notebooks
+data/*.db
+data/processed/
+*.csv
+.ipynb_checkpoints/
+
+# IDE/OS generated files
+.DS_Store

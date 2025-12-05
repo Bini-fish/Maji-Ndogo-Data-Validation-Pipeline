@@ -1,0 +1,5 @@
+pandas>=2.0.0
+sqlalchemy>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.2.0  # Common for subsequent ML steps mentioned in the notebook
+ipykernel>=6.21.0    # For the Jupyter Notebook
